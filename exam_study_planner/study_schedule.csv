@@ -1,0 +1,211 @@
+Date,Day,Start,End,Subject,Topic,Minutes
+2026-02-08,Sunday,08:00,08:18,Health,1. Introduction to Statistics,18
+2026-02-08,Sunday,08:33,09:27,Physics,1.1 Stern-Gerlach Experiment,54
+2026-02-08,Sunday,09:42,11:12,Business,Chapter 1 Learning in and about Complex Systems,90
+2026-02-08,Sunday,11:27,12:15,Health,1-1. Statistical and Critical Thinking,48
+2026-02-08,Sunday,13:00,14:06,Physics,1.2 Quantum State Vectors,66
+2026-02-08,Sunday,14:22,14:46,Business,Chapter 1 Learning in and about Complex Systems,24
+2026-02-08,Sunday,15:01,15:55,Health,1-2. Types of Data,54
+2026-02-09,Monday,08:00,09:24,Health,1-3. Collecting Sample Data,84
+2026-02-09,Monday,09:39,09:57,Physics,1.3 Matrix Notation,18
+2026-02-09,Monday,10:12,11:42,Business,Chapter 2 System Dynamics in Action,90
+2026-02-09,Monday,11:57,12:33,Health,2-1. Frequency Distributions for Organizing and Su,36
+2026-02-09,Monday,13:00,13:18,Physics,Problems,18
+2026-02-09,Monday,13:33,13:57,Business,Chapter 2 System Dynamics in Action,24
+2026-02-09,Monday,14:12,14:54,Physics,2.1 Operators; Eigenvalues; and Eigenvectors,42
+2026-02-09,Monday,15:09,15:51,Physics,2.2 New Operators,42
+2026-02-10,Tuesday,08:00,08:24,Health,2-2. Histograms,24
+2026-02-10,Tuesday,08:39,09:03,Physics,2.3 Measurement,24
+2026-02-10,Tuesday,09:18,09:36,Business,1. Problem Articulation (Boundary Selection),18
+2026-02-10,Tuesday,09:51,10:39,Health,2-3. Graphs That Enlighten and Graphs That Deceive,48
+2026-02-10,Tuesday,10:54,11:12,Physics,2.7 Spin-1 System,18
+2026-02-10,Tuesday,11:27,12:57,Business,Chapter 3,90
+2026-02-10,Tuesday,13:12,14:00,Health,2-4. Scatterplots; Correlation; and Regression,48
+2026-02-10,Tuesday,14:18,14:36,Physics,Problems,18
+2026-02-10,Tuesday,14:51,15:15,Physics,3.1 Schrödinger Equation,24
+2026-02-10,Tuesday,15:30,16:06,Physics,3.2 Spin Precession,36
+2026-02-11,Wednesday,08:00,09:12,Health,3-1. Measures of Center,72
+2026-02-11,Wednesday,09:26,10:20,Physics,3.2 Spin Precession,54
+2026-02-11,Wednesday,10:34,12:04,Business,Chapter 4 Structure and Behavior of Dynamic System,90
+2026-02-11,Wednesday,13:00,13:48,Health,3-2. Measures of Variation,48
+2026-02-11,Wednesday,14:05,14:23,Physics,3.3 Neutrino Oscillations,18
+2026-02-11,Wednesday,14:39,15:03,Business,Chapter 4 Structure and Behavior of Dynamic System,24
+2026-02-11,Wednesday,15:18,15:54,Physics,3.4 Time-Dependent Hamiltonians,36
+2026-02-12,Thursday,08:00,08:18,Health,3-2. Measures of Variation,18
+2026-02-12,Thursday,08:30,09:00,Physics,4.1 Einstein-Podolsky-Rosen Paradox,30
+2026-02-12,Thursday,09:15,10:45,Business,Chapter 5,90
+2026-02-12,Thursday,11:00,12:24,Health,3-3. Measures of Relative Standing and Boxplots,84
+2026-02-12,Thursday,13:00,13:18,Physics,4.2 Schrödinger Cat Paradox,18
+2026-02-12,Thursday,13:33,13:57,Business,Chapter 5,24
+2026-02-12,Thursday,14:12,14:36,Health,4-1. Basic Concepts of Probability,24
+2026-02-12,Thursday,14:51,15:09,Physics,5.1 Spectroscopy,18
+2026-02-12,Thursday,15:24,16:12,Physics,5.3 The Wave Function,48
+2026-02-13,Friday,08:00,08:36,Health,4-1. Basic Concepts of Probability,36
+2026-02-13,Friday,08:50,09:50,Physics,5.4 Infinite Square Well,60
+2026-02-13,Friday,10:05,10:35,Business,6. The magnitudes and timing of variables should b,30
+2026-02-13,Friday,10:50,11:56,Health,4-2. Addition Rule and Multiplication Rule,66
+2026-02-13,Friday,13:00,13:30,Physics,5.5 Finite Square Well,30
+2026-02-13,Friday,13:45,14:27,Business,4. Other loops you believe to be important.,42
+2026-02-13,Friday,14:41,14:59,Health,4-3. Complements; Conditional Probability; and Bay,18
+2026-02-13,Friday,15:17,15:41,Physics,5.6 Compare and Contrast,24
+2026-02-13,Friday,15:56,16:38,Business,2. What assumptions about information availability,42
+2026-02-14,Saturday,08:00,08:36,Health,4-3. Complements; Conditional Probability; and Bay,36
+2026-02-14,Saturday,08:48,09:48,Physics,5.7 Superposition States and Time Dependence,60
+2026-02-14,Saturday,10:03,10:45,Business,2. What assumptions about information availability,42
+2026-02-14,Saturday,10:58,11:52,Health,4-4. Risks and Odds,54
+2026-02-14,Saturday,13:00,13:18,Physics,5.9 Asymmetric Square Well: Sneak Peek at Perturba,18
+2026-02-14,Saturday,13:33,13:51,Business,Chapter 6 Stocks and Flows,18
+2026-02-14,Saturday,14:06,14:42,Health,4-5. Rates of Mortality; Fertility; and Morbidity,36
+2026-02-14,Saturday,14:56,15:20,Physics,5.10 Fitting Energy Eigenstates by Eye or by Compu,24
+2026-02-14,Saturday,15:35,16:29,Business,3. Stocks are the source of delays.,54
+2026-02-14,Saturday,16:46,17:04,Physics,Problems,18
+2026-02-15,Sunday,08:00,09:18,Health,4-6. Counting,78
+2026-02-15,Sunday,09:33,10:21,Physics,6.1 Free Particle Eigenstates,48
+2026-02-15,Sunday,10:36,11:06,Business,3. Stocks are the source of delays.,30
+2026-02-15,Sunday,11:18,12:00,Health,5-1. Probability Distributions,42
+2026-02-15,Sunday,13:00,13:48,Physics,6.2 Wave Packets,48
+2026-02-15,Sunday,14:03,15:33,Business,3. The traffic congestion example.,90
+2026-02-15,Sunday,15:45,16:09,Physics,6.3 Uncertainty Principle,24
+2026-02-16,Monday,08:00,08:18,Health,5-1. Probability Distributions,18
+2026-02-16,Monday,08:30,09:18,Physics,6.4 Unbound States and Scattering,48
+2026-02-16,Monday,09:33,09:51,Business,3. The traffic congestion example.,18
+2026-02-16,Monday,10:09,11:21,Health,5-2. Binomial Probability Distributions,72
+2026-02-16,Monday,11:35,11:59,Physics,6.5 Tunneling Through Barriers,24
+2026-02-16,Monday,13:00,13:18,Business,Chapter 7 Dynamics of Stocks and Flows,18
+2026-02-16,Monday,13:33,14:09,Health,5-3. Poisson Probability Distributions,36
+2026-02-16,Monday,14:22,14:52,Physics,6.6 Atom Interferometry,30
+2026-02-16,Monday,15:07,16:25,Business,1. Calculate and graph the total rate of inflow to,78
+2026-02-16,Monday,16:39,16:57,Physics,Problems,18
+2026-02-17,Tuesday,08:00,08:24,Health,5-3. Poisson Probability Distributions,24
+2026-02-17,Tuesday,08:40,09:04,Physics,7.1 Separating Center-of-Mass and Relative Motion,24
+2026-02-17,Tuesday,09:19,09:55,Business,1. Calculate and graph the total rate of inflow to,36
+2026-02-17,Tuesday,10:11,11:17,Health,6-1. The Standard Normal Distribution,66
+2026-02-17,Tuesday,11:32,12:08,Physics,7.3 Angular Momentum,36
+2026-02-17,Tuesday,13:00,14:18,Business,Chapter 8 Closing the Loop: Dynamics of Simple Str,78
+2026-02-17,Tuesday,14:33,15:03,Health,6-2. Real Applications of Normal Distributions,30
+2026-02-17,Tuesday,15:19,15:37,Physics,7.4 Separation of Variables: Spherical Coordinates,18
+2026-02-17,Tuesday,15:52,16:34,Physics,7.5 Motion of a Particle on a Ring,42
+2026-02-18,Wednesday,08:00,08:42,Health,6-2. Real Applications of Normal Distributions,42
+2026-02-18,Wednesday,08:55,10:25,Physics,7.6 Motion on a Sphere,90
+2026-02-18,Wednesday,10:40,11:10,Business,Chapter 8 Closing the Loop: Dynamics of Simple Str,30
+2026-02-18,Wednesday,11:25,12:31,Health,6-3. Sampling Distributions and Estimators,66
+2026-02-18,Wednesday,13:00,13:24,Physics,7.6 Motion on a Sphere,24
+2026-02-18,Wednesday,13:39,15:03,Business,1. The desired workforce increases from 1000 to 20,84
+2026-02-18,Wednesday,15:19,15:37,Health,6-4. The Central Limit Theorem,18
+2026-02-19,Thursday,08:00,08:24,Physics,8.2 Solving the Radial Equation,24
+2026-02-19,Thursday,08:39,09:15,Health,6-4. The Central Limit Theorem,36
+2026-02-19,Thursday,09:32,10:02,Business,1. The desired workforce increases from 1000 to 20,30
+2026-02-19,Thursday,10:16,10:52,Physics,8.3 Hydrogen Energies and Spectrum,36
+2026-02-19,Thursday,11:07,11:55,Health,6-5. Assessing Normality,48
+2026-02-19,Thursday,13:00,14:24,Business,Chapter 10 Path Dependence and Positive Feedback,84
+2026-02-19,Thursday,14:41,15:29,Physics,8.5 The Full Hydrogen Wave Functions,48
+2026-02-19,Thursday,15:44,16:20,Health,6-6. Normal as Approximation to Binomial,36
+2026-02-20,Friday,08:00,08:54,Physics,9.2 Quantum Mechanical Harmonic Oscillator,54
+2026-02-20,Friday,09:09,09:51,Health,6-6. Normal as Approximation to Binomial,42
+2026-02-20,Friday,10:05,10:35,Business,Chapter 10 Path Dependence and Positive Feedback,30
+2026-02-20,Friday,10:48,11:18,Physics,9.3 Wave Functions,30
+2026-02-20,Friday,11:33,12:51,Health,7-1. Estimating a Population Proportion,78
+2026-02-20,Friday,13:06,14:24,Business,Chapter 11 Delays,78
+2026-02-20,Friday,14:39,15:03,Physics,9.4 Dirac Notation,24
+2026-02-20,Friday,15:18,15:30,Physics,9.5 Matrix Representations,12
+2026-02-21,Saturday,08:00,08:36,Physics,9.8 Time Dependence,36
+2026-02-21,Saturday,08:50,10:14,Health,7-2. Estimating a Population Mean,84
+2026-02-21,Saturday,10:30,12:00,Business,1. Without using computer simulation; sketch the r,90
+2026-02-21,Saturday,13:00,13:18,Physics,Problems,18
+2026-02-21,Saturday,13:33,14:09,Health,7-3. Estimating a Population Standard Deviation or,36
+2026-02-21,Saturday,14:25,14:49,Business,1. Without using computer simulation; sketch the r,24
+2026-02-21,Saturday,15:04,15:28,Physics,10.1 Spin-1/2 Example,24
+2026-02-21,Saturday,15:43,16:31,Physics,10.3 Nondegenerate Perturbation Theory,48
+2026-02-22,Sunday,08:00,08:24,Physics,10.3 Nondegenerate Perturbation Theory,24
+2026-02-22,Sunday,08:35,09:59,Health,7-4. Bootstrapping: Using Technology for Estimates,84
+2026-02-22,Sunday,10:15,11:45,Business,Chapter 12 Coflows and Aging Chains,90
+2026-02-22,Sunday,13:00,13:48,Physics,10.4 Second-Order Nondegenerate Perturbation Theor,48
+2026-02-22,Sunday,14:03,14:39,Health,8-1. Basics of Hypothesis Testing,36
+2026-02-22,Sunday,14:55,15:19,Business,Chapter 12 Coflows and Aging Chains,24
+2026-02-22,Sunday,15:34,16:16,Physics,10.5 Degenerate Perturbation Theory,42
+2026-02-23,Monday,08:00,08:48,Physics,10.6 More Examples,48
+2026-02-23,Monday,09:03,09:51,Health,8-1. Basics of Hypothesis Testing,48
+2026-02-23,Monday,10:04,10:34,Business,5. What is the behavior of average experience if t,30
+2026-02-23,Monday,10:49,11:07,Physics,Problems,18
+2026-02-23,Monday,11:22,12:40,Health,8-2. Testing a Claim About a Proportion,78
+2026-02-23,Monday,13:00,13:18,Business,1. The Baker Criterion: The inputs to all decision,18
+2026-02-23,Monday,13:33,13:57,Physics,11.4 Diagonalization of the Hyperfine Perturbation,24
+2026-02-23,Monday,14:12,15:18,Business,1. In a model of a firm’s supply chain and invento,66
+2026-02-23,Monday,15:34,16:04,Physics,11.5 The Coupled Basis,30
+2026-02-24,Tuesday,08:00,08:54,Physics,11.6 Addition of Generalized Angular Momenta,54
+2026-02-24,Tuesday,09:09,10:09,Health,8-3. Testing a Claim About a Mean,60
+2026-02-24,Tuesday,10:24,11:54,Business,4. Discuss the implications of flexible goals. Und,90
+2026-02-24,Tuesday,13:00,13:24,Physics,12.1 Hydrogen Energy Levels,24
+2026-02-24,Tuesday,13:39,14:39,Health,8-4. Testing a Claim About a Standard Deviation or,60
+2026-02-24,Tuesday,14:55,15:19,Business,5. Specifying the domain for the independent varia,24
+2026-02-24,Tuesday,15:35,16:23,Physics,12.2 Fine Structure of Hydrogen,48
+2026-02-25,Wednesday,08:00,09:18,Physics,12.3 Zeeman Effect,78
+2026-02-25,Wednesday,09:33,10:15,Health,8-4. Testing a Claim About a Standard Deviation or,42
+2026-02-25,Wednesday,10:28,11:04,Business,5. Specifying the domain for the independent varia,36
+2026-02-25,Wednesday,11:18,11:42,Physics,13.1 Two Spin-1/2 Particles,24
+2026-02-25,Wednesday,11:57,13:09,Health,9-1. Two Proportions,72
+2026-02-25,Wednesday,13:24,14:42,Business,2. Formulate the relationship for the Effect of Sc,78
+2026-02-25,Wednesday,14:58,15:22,Physics,13.2 Two Identical Particles in One Dimension,24
+2026-02-26,Thursday,08:00,08:36,Physics,13.2 Two Identical Particles in One Dimension,36
+2026-02-26,Thursday,08:53,09:53,Health,9-2. Two Means: Independent Samples,60
+2026-02-26,Thursday,10:08,10:44,Business,2. Formulate the relationship for the Effect of Sc,36
+2026-02-26,Thursday,10:58,11:22,Physics,13.3 Interacting Particles,24
+2026-02-26,Thursday,11:37,12:37,Health,9-3. Two Dependent Samples (Matched Pairs),60
+2026-02-26,Thursday,13:00,14:18,Business,Chapter 16 Forecasts and Fudge Factors: Modeling E,78
+2026-02-26,Thursday,14:34,15:22,Physics,13.4 Example: The Helium Atom,48
+2026-02-27,Friday,08:00,08:18,Physics,13.5 The Periodic Table,18
+2026-02-27,Friday,08:33,09:45,Health,9-4. Two Variances or Standard Deviations,72
+2026-02-27,Friday,10:00,10:36,Business,Chapter 16 Forecasts and Fudge Factors: Modeling E,36
+2026-02-27,Friday,10:49,11:19,Physics,13.6 Example: The Hydrogen Molecule,30
+2026-02-27,Friday,11:34,12:22,Health,10-1. Correlation,48
+2026-02-27,Friday,13:00,14:18,Business,Chapter 17 Supply Chains and the Origin of Oscilla,78
+2026-02-27,Friday,14:34,15:04,Physics,14.1 Transition Probability,30
+2026-02-27,Friday,15:19,15:43,Physics,14.2 Harmonic Perturbation,24
+2026-02-27,Friday,15:58,16:22,Physics,14.3 Electric Dipole Interaction,24
+2026-02-28,Saturday,08:00,08:24,Physics,14.3 Electric Dipole Interaction,24
+2026-02-28,Saturday,08:40,09:28,Health,10-1. Correlation,48
+2026-02-28,Saturday,09:42,10:00,Business,Chapter 17 Supply Chains and the Origin of Oscilla,18
+2026-02-28,Saturday,10:13,10:43,Physics,14.4 Selection Rules,30
+2026-02-28,Saturday,10:58,12:16,Health,10-2. Regression,78
+2026-02-28,Saturday,13:00,14:30,Business,2. How does the amplification of demand depend on ,90
+2026-02-28,Saturday,14:45,15:15,Physics,15.1 The Energy Eigenvalues and Eigenstates of a P,30
+2026-02-28,Saturday,15:30,15:48,Physics,15.8 Calculation of the Model Parameters,18
+2026-02-28,Saturday,16:03,16:21,Physics,15.10 Practical Applications: Metals; Insulators; ,18
+2026-03-01,Sunday,08:00,09:12,Physics,16.1 Manipulating Atoms with Quantum Mechanical Fo,72
+2026-03-01,Sunday,09:26,10:02,Health,10-3. Prediction Intervals and Variation,36
+2026-03-01,Sunday,10:17,10:41,Business,2. How does the amplification of demand depend on ,24
+2026-03-01,Sunday,10:56,11:50,Physics,16.2 Quantum Information Processing,54
+2026-03-01,Sunday,13:00,13:42,Health,10-4. Multiple Regression,42
+2026-03-01,Sunday,13:56,15:26,Business,Chapter 18 The Manufacturing Supply Chain,90
+2026-03-01,Sunday,15:41,16:23,Health,10-5. Dummy Variables and Logistic Regression,42
+2026-03-02,Monday,08:00,08:18,Physics,16.2 Quantum Information Processing,18
+2026-03-02,Monday,08:35,08:59,Health,10-5. Dummy Variables and Logistic Regression,24
+2026-03-02,Monday,09:13,09:37,Business,Chapter 18 The Manufacturing Supply Chain,24
+2026-03-02,Monday,09:52,11:22,Physics,Resources,90
+2026-03-02,Monday,11:37,12:37,Health,11-1. Goodness-of-Fit,60
+2026-03-02,Monday,13:00,14:18,Business,Chapter 19 The Labor Supply Chain and the Origin o,78
+2026-03-02,Monday,14:33,15:09,Health,11-2. Contingency Tables,36
+2026-03-03,Tuesday,08:00,08:24,Physics,Resources,24
+2026-03-03,Tuesday,08:39,09:33,Health,11-2. Contingency Tables,54
+2026-03-03,Tuesday,09:45,11:15,Business,5. What policies would you recommend at this point,90
+2026-03-03,Tuesday,11:30,12:36,Health,12-1. One-Way ANOVA,66
+2026-03-03,Tuesday,13:00,13:24,Business,5. What policies would you recommend at this point,24
+2026-03-04,Wednesday,08:00,09:06,Health,12-2. Two-Way ANOVA,66
+2026-03-04,Wednesday,09:20,10:50,Business,Chapter 20 The Invisible Hand Sometimes Shakes: Co,90
+2026-03-04,Wednesday,11:05,11:53,Health,13-2. Sign Test,48
+2026-03-04,Wednesday,13:00,13:18,Business,Chapter 20 The Invisible Hand Sometimes Shakes: Co,18
+2026-03-05,Thursday,08:00,08:30,Health,13-3. Wilcoxon Signed-Ranks Test for Matched Pairs,30
+2026-03-05,Thursday,08:45,09:45,Business,Chapter 21 Truth and Beauty: Validation and Model ,60
+2026-03-05,Thursday,10:00,10:24,Health,13-4. Wilcoxon Rank-Sum Test for Two Independent S,24
+2026-03-05,Thursday,10:39,11:15,Business,5. Extreme,36
+2026-03-05,Thursday,11:30,12:00,Health,13-5. Kruskal-Wallis Test for Three or More Sample,30
+2026-03-05,Thursday,13:00,13:24,Health,13-6. Rank Correlation,24
+2026-03-06,Friday,08:00,08:36,Health,13-6. Rank Correlation,36
+2026-03-06,Friday,08:53,09:17,Business,Chapter 21,24
+2026-03-06,Friday,09:32,10:26,Health,14-1. Life Tables,54
+2026-03-06,Friday,10:41,11:47,Business,3. Models of competitive dynamics among firms must,66
+2026-03-07,Saturday,08:00,09:24,Health,14-2. Kaplan-Meier Survival Analysis,84
+2026-03-07,Saturday,09:39,10:21,Business,3. Models of competitive dynamics among firms must,42
+2026-03-07,Saturday,10:33,11:09,Business,6. Models in the literature (many are cited in the,36
+2026-03-08,Sunday,08:00,08:30,Health,14-2. Kaplan-Meier Survival Analysis,30
+2026-03-08,Sunday,08:45,09:57,Business,Chapter 22 Challenges for the Future,72
